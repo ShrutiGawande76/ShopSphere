@@ -1,4 +1,4 @@
-# 🛒 ShopSphere – Full Stack E-commerce Web Application
+# ShopSphere – Full Stack E-commerce Web Application
 
 
 ShopSphere is a modern full-stack e-commerce web application designed to deliver a seamless online shopping experience. It enables users to explore products, manage their shopping activities, and complete purchases efficiently through an intuitive and responsive interface.
