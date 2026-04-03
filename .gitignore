@@ -1,0 +1,26 @@
+# dependencies
+node_modules/
+backend/uploads/
+.pnp
+.pnp.js
+
+# build files
+build/
+dist/
+
+# environment files 🔐
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# misc
+.DS_Store
+coverage/
